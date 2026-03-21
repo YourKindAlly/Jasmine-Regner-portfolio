@@ -8,13 +8,13 @@
 
 ![Rattitude enemy pathfinding](rattitude.gif)
 
-This was one of my biggest challenges as a programmer up until that point. I had never worked with pathfinding or A* before. And to top it all off, it was ona a three day game jam!
+This was one of my biggest challenges as a programmer up until that point. I had never worked with pathfinding or A* before. And to top it off, it was a three day game jam!
 
 ## My part in the team
-I spent 12 hours to read about how A* is implemented and making the code from scratch. We used the 2D tilemap grid to make the movement and then I used A* to make the enemy AI/pathfinding.
+We needed a 2D grid in a 3D game, which meant that we needed a custom solution for the AI navigation. I spent 12 hours to research how A* is implemented and made the code from scratch.
 
 ## Code snippet
-The enemy movement that uses A* pathfinding.
+AI navigation system using A*.
 
 <details>
 <summary>Show me!</summary>

@@ -6,7 +6,7 @@
 
 14th November 2024 to 3rd January 2025.
 
-I loved working with this game. It taught me a lot about programming design patterns, when to make critical decisions and my ability to work in a team.
+Working on this game taught me a lot about programming design patterns, how to make critical decisions, and my ability to work in a team as a programmer.
 
 ![Pogo Pirates lobby](PogoPiratesLobby.gif)
 
@@ -17,18 +17,19 @@ During the creation of Pogo Pirates, I worked with:
 * The core gameloop
 * Character movement and actions
 
-Among these I developed or used:
+Among these I developed and used:
 
-* Singletons and do not destroy in Unity
-* Unity's new input system to develop a local multiplayer game
+* Singletons
+* Unity's new input system
+* System for a local multiplayer game
 * State machines
 * Observer patterns
 
 ## Teamwork
-Our team used scrum to create a good flow. We used weekly sprints and set up goals to be completed and helped each other out whenever needed.
+Our team used scrum to create a good workflow. We used weekly sprints and set up goals to be completed. We made sure that we supported each other and had the help we needed.
 
 ## Code snippet
-The user class was used to keep track of a player's game info and instantiate their parts into the game.
+User class which is used to keep track of a player's instance information.
 
 <details>
 <summary>→ Show me! ←</summary>

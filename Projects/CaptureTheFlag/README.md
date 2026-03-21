@@ -4,20 +4,20 @@
 
 11th of August 2025 until 17th of August 2025.
 
-Capture the flag is an unreleased solo project. It is a LAN multiplayer game made in Godot. The players play in two teams, red and blue. Red has to kill the blue team while the blue team needs to get to the flags and then return to their base.
+Capture the flag is an unreleased solo project. It is a LAN multiplayer game made in Godot. The players choose between two teams, red and blue. Red has to kill the blue team while the blue team needs to get to the flags and then return to their base.
 
-It was quite a challenge to work with multiplayer as I had never done so before.I did learn how server and clients work and how to host a dedicated server in Godot.
+It was quite a challenge to work with multiplayer as I had never done so before.I learnt how servers and clients work, and how to host a dedicated server in Godot.
 
 ![Capture the Flag lobby and gameplay](CaptureTheFlag.gif)
 
 # What I did
-* I made a dedicated server to use for LAN multiplayer
-* I made functions that transferred data between server and clients
-* I made sure that the transferred data was done so safely to avoid cheating
+* I created a dedicated server to use for LAN multiplayer
+* I created methods that transferred data between server and clients
+* I ensured that the transferred data was done safely to avoid cheating
 
 # Code snippet
 
-Here is a code snippet of the script that handles the lobby, such as when a player joins and leaves.
+The lobby script handles the lobby, when a player joins or leaves, etc.
 
 <details>
 <summary>Show me!</summary>
