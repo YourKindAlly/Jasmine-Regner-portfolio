@@ -17,3 +17,5 @@ A week long game project where I experimented with online multiplayer using Godo
 A video game that was part of a three day game jam which won in several categories and was one of the games that could potentially have won the main category.
 
 ### [Ignis](Projects/Ignis/README.md) ← Click for more info!
+
+A bot for the chat platform Nerimity. Using Javascript, Typescript and Node.js.
