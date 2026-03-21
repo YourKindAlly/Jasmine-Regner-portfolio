@@ -1,6 +1,6 @@
 # Jasmine Regnér's portfolio
 
-Welcome to my portfolio! I specialize in game development as it combines my two favorite hobbies, gaming and programming. I do work with other projects that are game adjecent among other tools.
+Welcome to my portfolio! I specialize in game development as it combines my two favorite hobbies, gaming and programming. I do work with other projects that are game adjecent, as well as other tools.
 
 ## Game projects
 
@@ -15,6 +15,8 @@ A week long game project where I experimented with online multiplayer using Godo
 ### [Rattitude](Projects/Rattitude/README.md) ← Click for more info!
 
 A video game that was part of a three day game jam which won in several categories and was one of the games that could potentially have won the main category.
+
+## Bot projects
 
 ### [Ignis](Projects/Ignis/README.md) ← Click for more info!
 

@@ -1,24 +1,37 @@
 # Capture the Flag
 
+[Github repo](https://github.com/YourKindAlly/CaptureFlag)
+
 _Worked as Gameplay Programmer and Pixel Artist_
 
 11th of August 2025 until 17th of August 2025.
 
-Capture the flag is an unreleased solo project. It is a LAN multiplayer game made in Godot. The players choose between two teams, red and blue. Red has to kill the blue team while the blue team needs to get to the flags and then return to their base.
-
-It was quite a challenge to work with multiplayer as I had never done so before.I learnt how servers and clients work, and how to host a dedicated server in Godot.
+It was quite a challenge to work with multiplayer as I had never done so before. I learnt how servers and clients work, and how to host a dedicated server in Godot.
 
 ![Capture the Flag lobby and gameplay](CaptureTheFlag.gif)
 
-# What I did
+## Project
+
+Capture the flag is an unreleased solo project. It is a LAN multiplayer game made in Godot. The players choose between two teams, red and blue. Red has to kill the blue team while the blue team needs to get to the flags and then return to their base.
 
 - I created a dedicated server to use for LAN multiplayer
 - I created methods that transferred data between server and clients
-- I ensured that the transferred data was done safely to avoid cheating
+- I ensured that the transferred data was done safely to prevent cheating
 
-# Code snippet
+### Tools used
 
-The lobby script handles the lobby, when a player joins or leaves, etc.
+- Godot 4
+- GDscript
+- Aseprite
+
+### Techniques used
+
+- CLI command to run the server
+- Multiplayer networking
+
+### Code snippet
+
+The lobby script handles the lobby, when a player joins or leaves, etc.<a href="code-snippet">¹</a>
 
 <details>
 <summary>Show me!</summary>
@@ -122,4 +135,6 @@ func get_team_container(team: Enums.Team) -> VBoxContainer:
 ...
 ```
 
-</details>
+</details><br />
+
+<p id="code-snippet">¹ <a href="https://github.com/YourKindAlly/CaptureFlag/blob/main/scripts/server.gd">Capture the Flag/server.gd</a></p>

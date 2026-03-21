@@ -10,13 +10,21 @@ Working on this game taught me a lot about programming design patterns, how to m
 
 ![Pogo Pirates lobby](PogoPiratesLobby.gif)
 
-## Gameplay
+# Project
+
+## Tools used
+
+- Unity Engine
+- C#
+
+## Techniques used
 
 During the creation of Pogo Pirates, I worked with:
 
-- The join lobby screen
-- The core gameloop
-- Character movement and actions
+- Lobby menu
+- Core gameloop
+- Character movement
+- Character actions
 
 Among these I developed and used:
 
