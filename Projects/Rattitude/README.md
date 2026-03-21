@@ -1,20 +1,23 @@
 # Rattitude
 
 [itch.io](https://lynche.itch.io/rattitude)
+[Github Repo](https://github.com/Cu1us/throw-rat-at-fish)
 
-*Worked as Gameplay Programmer*
+_Worked as Gameplay Programmer_
 
 18th of October 2024 until 20th of October 2024.
 
 ![Rattitude enemy pathfinding](rattitude.gif)
 
-This was one of my biggest challenges as a programmer up until that point. I had never worked with pathfinding or A* before. And to top it off, it was a three day game jam!
+This was one of my biggest challenges as a programmer up until that point. I had never worked with pathfinding or A\* before. And to top it off, it was a three day game jam!
 
 ## My part in the team
-We needed a 2D grid in a 3D game, which meant that we needed a custom solution for the AI navigation. I spent 12 hours to research how A* is implemented and made the code from scratch.
+
+We needed a 2D grid in a 3D game, which meant that we needed a custom solution for the AI navigation. I spent 12 hours to research how A\* is implemented and made the code from scratch.
 
 ## Code snippet
-AI navigation system using A*.
+
+AI navigation system using A\*.
 
 <details>
 <summary>Show me!</summary>
@@ -27,7 +30,7 @@ public class EnemyMovement : GridMovement
     [SerializeField] private int maxDirectDistanceBeforeMove = 100;
     [SerializeField] private int maxDistanceScore = 300;
     [SerializeField] GameObject deathParticlePrefab;
-    
+
     ...
 
     private void OnEnable() => player.onMove.AddListener(FindLowestScore);
@@ -126,4 +129,5 @@ public class EnemyMovement : GridMovement
     ...
 }
 ```
+
 </details>
