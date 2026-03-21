@@ -8,9 +8,20 @@ _Worked as Gameplay Programmer_
 
 18th of October 2024 until 20th of October 2024.
 
+## Project
+
 ![Rattitude enemy pathfinding](rattitude.gif)
 
 This was one of my biggest challenges as a programmer up until that point. I had never worked with pathfinding or A\* before. And to top it off, it was a three day game jam!
+
+### Tools used
+
+- Unity Engine
+- C#
+
+### Techniques used
+
+- A\* navigation
 
 ## My part in the team
 
@@ -18,7 +29,7 @@ We needed a 2D grid in a 3D game, which meant that we needed a custom solution f
 
 ## Code snippet
 
-AI navigation system using A\*.
+AI navigation system using A\*.<a href="code-snippet">¹</a>
 
 <details>
 <summary>Show me!</summary>
@@ -131,4 +142,6 @@ public class EnemyMovement : GridMovement
 }
 ```
 
-</details>
+</details><br />
+
+<p id="code-snippet">¹ <a href="https://github.com/Cu1us/throw-rat-at-fish/blob/main/Assets/Scripts/EnemyMovement.cs">Rattitude/EnemyMovement.cs</a></p>
